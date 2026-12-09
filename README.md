@@ -7,17 +7,56 @@
 
 ## 🚀 Things I've shipped
 
-| Project | What it does |
-| --- | --- |
-| [🐟 Koi pond home page](https://koi-pond-kit.vercel.app) | My personal site: an interactive koi pond ([code](https://github.com/tejaswinichigurupati2003-source/digital-playground)) |
-| [🌿 Glowleaf](https://glowleaf-bay.vercel.app) | Creator collaboration operations platform |
-| [🎙️ Vyapaar Voice](https://vyapaar-voice-hackathon.vercel.app) | Voice-first merchant ledger with Sarvam speech and WhatsApp ([code](https://github.com/tejaswinichigurupati2003-source/vyapaar-voice-hackathon)) |
-| [📈 VC Pipeline Intelligence](https://vc-pipeline-intelligence-two.vercel.app) | Fresh, verified signals from the investors you track |
-| [🏠 Aangan Enquiry](https://aangan-dashboard-gamma.vercel.app) | Phone-enquiry system: Vani + Supabase + Gemini |
-| [🥬 Freshroots Copilot](https://freshroots-copilot-bice.vercel.app) | Demand planning copilot |
-| [👟 Kicks Partner Desk](https://kicks-partner-desk.vercel.app) | Partner desk for a sneaker brand |
-| [🧑‍💼 Kargo Hiring Copilot](https://kargo-hiring-copilot-inky.vercel.app) | Hiring workflow copilot |
-| [🤖 Meera](https://meera-telegram-linkedin-bot.vercel.app) | Telegram → LinkedIn bot |
+<table>
+<tr><td width="33%" valign="top">
+<h3>🐟 Koi Pond Home Page</h3>
+<p>My personal site: an interactive koi pond</p>
+<a href="https://koi-pond-kit.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/digital-playground"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td><td width="33%" valign="top">
+<h3>🌿 Glowleaf</h3>
+<p>Creator collaboration operations platform</p>
+<a href="https://glowleaf-bay.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/glowleaf"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td><td width="33%" valign="top">
+<h3>🎙️ Vyapaar Voice</h3>
+<p>Voice-first merchant ledger with Sarvam speech and WhatsApp</p>
+<a href="https://vyapaar-voice-hackathon.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/vyapaar-voice-hackathon"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td></tr>
+<tr><td width="33%" valign="top">
+<h3>📈 VC Pipeline Intelligence</h3>
+<p>Fresh, verified signals from the investors you track</p>
+<a href="https://vc-pipeline-intelligence-two.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/vc-pipeline-intelligence"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td><td width="33%" valign="top">
+<h3>🏠 Aangan Enquiry</h3>
+<p>Phone-enquiry system: Vani + Supabase + Gemini</p>
+<a href="https://aangan-dashboard-gamma.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/aangan-enquiry"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td><td width="33%" valign="top">
+<h3>🥬 Freshroots Copilot</h3>
+<p>Demand planning copilot</p>
+<a href="https://freshroots-copilot-bice.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/freshroots-copilot"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td></tr>
+<tr><td width="33%" valign="top">
+<h3>👟 Kicks Partner Desk</h3>
+<p>Partner desk for a sneaker brand</p>
+<a href="https://kicks-partner-desk.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/kicks-partner-desk"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td><td width="33%" valign="top">
+<h3>🧑‍💼 Kargo Hiring Copilot</h3>
+<p>Hiring workflow copilot</p>
+<a href="https://kargo-hiring-copilot-inky.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/kargo-hiring-copilot"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td><td width="33%" valign="top">
+<h3>🤖 Meera</h3>
+<p>Telegram to LinkedIn bot</p>
+<a href="https://meera-telegram-linkedin-bot.vercel.app"><img src="https://img.shields.io/badge/Live-demo-2ea44f?style=flat-square" alt="Live demo"/></a>
+<a href="https://github.com/tejaswinichigurupati2003-source/meera-telegram-linkedin-bot"><img src="https://img.shields.io/badge/Source-code-24292f?style=flat-square&logo=github" alt="Source"/></a>
+</td></tr>
+</table>
 
 ## 🧰 Tools I use
 
@@ -31,8 +70,9 @@
 ## 📊 Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=tejaswinichigurupati2003-source&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejaswinichigurupati2003-source&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/tejaswinichigurupati2003-source?style=for-the-badge&logo=github&color=8957e5" />
+  <img src="https://img.shields.io/github/stars/tejaswinichigurupati2003-source?style=for-the-badge&logo=github&color=e3b341" />
+  <img src="https://img.shields.io/github/last-commit/tejaswinichigurupati2003-source/digital-playground?style=for-the-badge&logo=github&label=last%20commit&color=2ea44f" />
 </p>
 
 <p align="center"><a href="https://koi-pond-kit.vercel.app">🐟 Visit my pond</a></p>
